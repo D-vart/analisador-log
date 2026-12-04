@@ -1,0 +1,23 @@
+RELATÓRIO DE TRIAGEM — LOGS DE AUTENTICAÇÃO
+================================================
+Total de eventos: 40
+Logins com sucesso: 24
+Falhas de login: 16
+Período analisado: 2026-12-01 08:58:02 até 2026-12-01 09:50:11
+
+FALHAS POR IP (ordem decrescente)
+------------------------------------------------
+203.0.113.45: 13 falha(s)
+198.51.100.23: 1 falha(s)
+192.0.2.87: 1 falha(s)
+198.51.100.14: 1 falha(s)
+
+POSSÍVEIS TENTATIVAS DE FORÇA BRUTA (limite: 5 falhas em 10 min)
+------------------------------------------------
+IP suspeito: 203.0.113.45
+  Total de falhas: 13
+  Maior rajada em 10 min: 13 falha(s)
+  Primeira falha: 2026-12-01 09:02:11 | Última falha: 2026-12-01 09:09:18
+  Ação sugerida: investigar o IP e avaliar bloqueio temporário; verificar se houve login com sucesso após as falhas.
+
+Observação: este relatório é uma triagem inicial. A decisão de escalar ou encerrar o caso depende de contexto adicional (o IP é conhecido? houve acesso bem-sucedido? o usuário reconhece as tentativas?).
